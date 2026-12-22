@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy / プライバシーポリシー — SnoreTrace</title>
-<meta name="description" content="SnoreTrace privacy policy. The app collects nothing the developer can access, has no server and no network access, and keeps every recording inside the app area on your device.">
+<meta name="description" content="SnoreTrace privacy policy. Recordings, snoring records and tags stay on your device. Explains the banner ads shown before purchase and the usage data that is sent only if you agree.">
 <style>
   :root{
     color-scheme: light dark;
@@ -42,10 +42,17 @@
 
 <section id="en" lang="en">
 <h2>English</h2>
-<p class="muted">Last updated: 2026-07-31</p>
+<p class="muted">Last updated: 2026-12-23</p>
 
 <h3>1. Overview</h3>
-<p>SnoreTrace does not collect any user information that the developer can access. No account is required, there is no server of our own, and no advertising, tracking, or analytics SDK is included. The app contains no networking code at all.</p>
+<p>SnoreTrace ("the app") does not collect information that directly identifies you, such as your name, email address or phone number. No account is required, and the developer has no server.</p>
+<p><b>Your recordings, snoring records and tags stay on your device. They are never sent to the developer, to the advertising service or to the analytics service.</b></p>
+<p>The app communicates outside your device only for the following:</p>
+<ul>
+  <li><a href="#en-iap">Purchases, restoring purchases and price checks with the App Store (handled by Apple)</a></li>
+  <li><a href="#en-ads">Data needed to show Google AdMob ads (only if you have not bought SnoreTrace Pro; no ads in the European Economic Area, the UK or Switzerland)</a></li>
+  <li><a href="#en-usage">Usage data (only if you choose "Send")</a></li>
+</ul>
 
 <h3>2. Where your recordings live</h3>
 <p>Everything the app produces while you sleep — the session log, the volume envelope, and the short audio clips of detected events — is written only inside the app's own area on your device. None of it is uploaded, and neither the developer nor any third party can reach it. The files are stored with iOS file protection enabled.</p>
@@ -53,37 +60,53 @@
 <h3>3. Sounds from others in the room</h3>
 <p>The microphone records whatever is audible in the room, so the voice or breathing of anyone sharing the room with you may be captured as well. Please let them know before you start recording. As with your own audio, these recordings stay on your device and are never uploaded.</p>
 
-<h3>4. When data leaves your device</h3>
-<p>Recorded material leaves your device only when you deliberately hand it to another app yourself — for example by using the iOS share sheet to send a file to Files, Mail, or a messaging app. The app never initiates a transfer on its own. Once you hand a file to another app, that app's own policy applies to it.</p>
+<h3>4. Microphone</h3>
+<p>The microphone is used to record while a session that you started is running, and to show the current sound level while the "Fine-tune detection" screen is open (nothing is recorded there). The app does not listen at any other time, and it stops using audio input when you stop recording. The microphone and the recordings are not used for ads or usage data.</p>
 
-<h3>5. Microphone</h3>
-<p>The microphone is used only to record while a session that you started is running. The app does not listen in the background outside a session you have started, and it stops using audio input when you stop recording.</p>
+<h3 id="en-usage">5. Usage data</h3>
+<p>Usage data is sent to Google's analytics service (Firebase Analytics) only if you choose "Send" on the "Send usage data?" screen at first launch. You can change this anytime in Settings &gt; "Send usage data". Until you turn it on, Firebase is not started and nothing is sent. The app works the same either way.</p>
+<p><b>What is sent:</b> whether you finished the first launch; whether you recorded your first night (a single yes, once); where you opened the SnoreTrace Pro screen from; purchase results (completed, cancelled, pending or error); whether you tapped "Restore purchase"; number of launches and time in the app; device model, iOS and app version; language and country or region; an identifier created for this app.</p>
+<p><b>What is never sent:</b> your recordings; how often, how long and how loudly you snore; when your recordings start and end, and how many nights you recorded; the tags you add to a night. While a recording is running, usage measurement is paused, so the time you spend asleep is not counted as time in the app.</p>
+<p>Usage data is used to find and fix what is hard to use. It is not used to show ads or to choose who sees ads. It is sent to Google LLC, which handles it under the Firebase data processing terms. These terms require Google to protect the data at the same level as this policy, and the app uses Firebase only under them. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
 
-<h3>6. Notifications</h3>
-<p>The app does not use push notifications. Because it has no network access, no push service is involved.</p>
+<h3 id="en-ads">6. Ads</h3>
+<p>If you have not bought SnoreTrace Pro, the app shows one Google AdMob banner ad at the bottom of the Trends and Settings screens. There are no ads while recording, on the Tonight screen, on the morning report, during the first launch or on the purchase screen, and no ads are loaded while a recording is running. No ads are shown on the App Store in the European Economic Area, the UK or Switzerland.</p>
+<p>To show ads, Google may collect and use device identifiers, approximate location estimated from your IP address, and records of ad views and taps. See <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>. The app shows ads only under terms that require Google to protect data at the same level as this policy.</p>
+<p>The app does not ask for tracking permission (App Tracking Transparency), so the advertising identifier (IDFA) stays unavailable. Buying SnoreTrace Pro removes ads.</p>
 
-<h3>7. In-app purchase</h3>
-<p>The one-time, non-consumable in-app purchase is processed by Apple's App Store. The developer never receives your payment details.</p>
+<h3 id="en-iap">7. In-app purchase</h3>
+<p>"SnoreTrace Pro" (one-time, non-consumable) is processed by Apple's App Store. The developer never receives your payment details. There is no subscription.</p>
 
-<h3>8. Data requests</h3>
-<p>Because no personal data ever reaches the developer, there is nothing for us to disclose, correct, or delete. Deleting the app removes every recording and setting held on your device.</p>
+<h3>8. Retention and how to stop sending</h3>
+<p>Turn off Settings &gt; "Send usage data" to stop sending from then on. Individual records already sent are deleted when the Google Analytics data retention period ends; aggregated counts that do not identify anyone remain in reports. The developer cannot tell whose records they are, so cannot find and delete them individually.</p>
+<p>Deleting the app removes every recording and setting held on your device.</p>
 
-<h3>9. Contact</h3>
-<p>Questions about this policy are handled through GitHub Issues (a GitHub account is required; you can create one in a few minutes).</p>
+<h3>9. Notifications</h3>
+<p>The app does not use push notifications.</p>
+
+<h3>10. Contact</h3>
+<p>Questions about this policy, including questions about deletion, are handled through GitHub Issues (a GitHub account is required; you can create one in a few minutes).</p>
 <p><a class="cta" href="https://github.com/TodaMasao/snoretrace-legal/issues/new">Ask a question / report an issue (GitHub Issues)</a></p>
 
-<h3>10. Changes</h3>
-<p>This policy may be updated. Changes take effect when they are posted on this page.</p>
+<h3>11. Changes</h3>
+<p>When this policy changes, this page and its "Last updated" date are updated.</p>
 </section>
 
 <hr>
 
 <section id="ja" lang="ja">
 <h2>日本語</h2>
-<p class="muted">最終更新日: 2026-07-31</p>
+<p class="muted">最終更新日: 2026-12-23</p>
 
 <h3>1. 基本方針</h3>
-<p>SnoreTrace（以下「本アプリ」）は、開発者がアクセスできる形でのユーザー情報を一切収集しません。アカウント登録は不要で、独自サーバーも存在しません。広告・トラッキング・分析SDKは一切組み込まれておらず、通信を行うコードそのものがありません。</p>
+<p>SnoreTrace（以下「本アプリ」）は、氏名・メールアドレス・電話番号など個人を直接特定できる情報を取得しません。アカウント登録は不要で、開発者のサーバーもありません。</p>
+<p><b>録音・いびきの記録・タグはお使いの端末の中だけに保存されます。開発者にも、広告や分析のサービスにも送りません。</b></p>
+<p>本アプリが端末の外とやり取りするのは次のものだけです。</p>
+<ul>
+  <li><a href="#ja-iap">App Store との購入・購入の復元・価格の確認（Apple が処理します）</a></li>
+  <li><a href="#ja-ads">Google AdMob の広告の配信に必要なデータ（SnoreTrace Pro を購入していないときだけ。欧州経済領域・英国・スイスでは広告を出しません）</a></li>
+  <li><a href="#ja-usage">アプリの利用状況（「送る」を選んだときだけ）</a></li>
+</ul>
 
 <h3>2. 録音データの保存先</h3>
 <p>睡眠中に本アプリが作成するもの（セッションの記録、音量エンベロープ、検知したイベントの短い音声クリップ）は、すべてお使いの端末内のアプリ領域にのみ書き込まれます。外部に送信されることはなく、開発者を含む第三者がアクセスすることもできません。これらのファイルはiOSのファイル保護を有効にして保存されます。</p>
@@ -91,27 +114,56 @@
 <h3>3. 同室の方の音について</h3>
 <p>マイクは部屋で聞こえる音をそのまま録音するため、同室の方の声や寝息も録音されることがあります。録音を始める前にひとことお伝えください。ご自身の音声と同様、これらも端末内にのみ保存され、外部に送信されることはありません。</p>
 
-<h3>4. データが端末の外に出る場合</h3>
-<p>録音した内容が端末の外に出るのは、あなたご自身が明示的に他のアプリへ渡したときだけです（iOSの共有シートでファイル／メール／メッセージアプリなどに送る場合など）。本アプリの側から送信を始めることはありません。他のアプリへ渡した後の取り扱いは、渡し先のアプリの方針に従います。</p>
+<h3>4. マイクの利用</h3>
+<p>マイクは、あなたが開始したセッションの実行中の録音と、「検知の微調整」の画面を開いている間の音の大きさの表示（この画面では録音しません）にだけ使用します。それ以外の時間に聞き取りを行うことはなく、録音を停止すればオーディオ入力の使用も終了します。マイクと録音を広告や利用状況のために使うことはありません。</p>
 
-<h3>5. マイクの利用</h3>
-<p>マイクは、あなたが開始したセッションの実行中にのみ使用します。開始していない時間にバックグラウンドで聞き取りを行うことはなく、録音を停止すればオーディオ入力の使用も終了します。</p>
+<h3 id="ja-usage">5. 利用状況の送信について</h3>
+<p>アプリの利用状況を Google の分析サービス（Firebase Analytics）へ送るのは「送る」を選んだときだけです。はじめて起動したときの「利用状況を送りますか？」の画面でお尋ねします。送るかどうかは設定の「利用状況を送る」でいつでも変えられます。</p>
+<p>「送る」を選ぶか設定でオンにするまでは Firebase を起動せず1件も送りません。送らなくても使い方は変わりません。</p>
+<p><b>送るもの</b></p>
+<ul>
+  <li>はじめての起動を終えたか</li>
+  <li>はじめての夜を記録できたか（1回だけ送る印です）</li>
+  <li>SnoreTrace Pro の画面をどこから開いたか</li>
+  <li>購入の結果（完了・取り消し・承認待ち・エラーのどれか）</li>
+  <li>「購入を復元」を押したか</li>
+  <li>起動した回数と使っていた時間</li>
+  <li>端末の機種・iOS とアプリの版</li>
+  <li>言語・国や地域</li>
+  <li>このアプリ用に作られる番号</li>
+</ul>
+<p><b>送らないもの</b></p>
+<ul>
+  <li>録音した音</li>
+  <li>いびきの回数・長さ・大きさ</li>
+  <li>録音の開始と終了の時刻・録った夜の数</li>
+  <li>夜に付けたタグ</li>
+</ul>
+<p>録音のあいだは利用状況の計測を止めます。眠っていた時間が「使っていた時間」に数えられることはありません。</p>
+<p>送った利用状況は使いにくいところを見つけて直すために使います。広告を出すことや広告を出す相手を選ぶことには使いません。</p>
+<p>送り先は Google LLC です。Google は Firebase のデータ処理の条項に従って扱います。この条項はこのプライバシーポリシーと同じ水準の保護を Google に求めるもので、本アプリはこの条項に基づいてだけ Firebase を使います。詳しくは <a href="https://firebase.google.com/support/privacy">Firebase のプライバシーとセキュリティ</a>をご覧ください。</p>
 
-<h3>6. 通知</h3>
-<p>本アプリはプッシュ通知を使用しません。通信を行わないため、プッシュ通知の仕組み自体が関与しません。</p>
+<h3 id="ja-ads">6. 広告について</h3>
+<p>SnoreTrace Pro を購入していないときは、「推移」と「設定」の画面の下に Google AdMob のバナー広告を1つ出します。録音中・「今夜」の画面・朝レポート・はじめての起動の案内・購入の画面には出しません。録音中に広告を読み込むこともありません。欧州経済領域・英国・スイスの App Store では広告を出しません。</p>
+<p>広告を出すために Google は端末の識別子・IP アドレスから推定したおおよその地域・広告の表示と操作の記録などを集めて使うことがあります。詳しくは <a href="https://policies.google.com/technologies/ads">Google の広告のポリシー</a>をご覧ください。本アプリはこのプライバシーポリシーと同じ水準の保護を Google に求める規約に基づいてだけ広告を出します。</p>
+<p>本アプリは広告のための追跡の許可（App Tracking Transparency）を求めません。そのため広告識別子（IDFA）は使えないままです。SnoreTrace Pro を購入すると広告は表示されません。</p>
 
-<h3>7. App内課金</h3>
-<p>買い切り（非消費型）のApp内課金の処理は Apple の App Store を通じて行われ、開発者が支払い情報を取得することはありません。</p>
+<h3 id="ja-iap">7. App内課金</h3>
+<p>「SnoreTrace Pro」（買い切り・非消費型）の処理は Apple の App Store を通じて行われ、開発者が支払い情報を取得することはありません。サブスクリプションはありません。</p>
 
-<h3>8. データに関するご請求</h3>
-<p>本アプリは開発者がアクセスできる個人データを一切収集しないため、データの開示・訂正・削除等のご請求は発生しません。端末内の録音データと設定は、アプリを削除すればすべて消去されます。</p>
+<h3>8. 送った利用状況の保存期間と送信の止め方</h3>
+<p>設定の「利用状況を送る」をオフにするとそれ以降は送りません。すでに送った1件ごとの記録は Google Analytics のデータ保持期間が過ぎると消えます。個人を特定しない集計の数はレポートに残ります。開発者には送った記録がどなたのものか分からないので個別に探して消すことはできません。</p>
+<p>端末内の録音データと設定は、アプリを削除すればすべて消去されます。</p>
 
-<h3>9. お問い合わせ</h3>
-<p>本ポリシーに関するお問い合わせは GitHub Issues で受け付けています（GitHubアカウントが必要です。お持ちでない場合は数分で作成できます）。</p>
+<h3>9. 通知</h3>
+<p>本アプリはプッシュ通知を使用しません。</p>
+
+<h3>10. お問い合わせ</h3>
+<p>本ポリシーに関するお問い合わせ（データを消すことについての質問も含みます）は GitHub Issues で受け付けています（GitHubアカウントが必要です。お持ちでない場合は数分で作成できます）。</p>
 <p><a class="cta" href="https://github.com/TodaMasao/snoretrace-legal/issues/new">サポート窓口に質問・報告する（GitHub Issues）</a></p>
 
-<h3>10. 本ポリシーの変更</h3>
-<p>本ポリシーは必要に応じて変更されることがあります。変更後の内容は本ページに掲示した時点で効力を生じます。</p>
+<h3>11. 本ポリシーの変更</h3>
+<p>このポリシーを変えるときはこのページを更新し、最終更新日を書き換えます。</p>
 </section>
 
 <aside class="notice">
